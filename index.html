@@ -5,13 +5,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Theophile Boraud – 3D Resume</title>
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet"
-        href="https://use.fontawesome.com/releases/v5.15.2/css/all.css"
-        crossorigin="anonymous">
-
-  <!-- CSS -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.2/css/all.css" crossorigin="anonymous">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,6 +17,11 @@
       <button class="btn" data-side="left">Skills</button>
       <button class="btn" data-side="top">Projects</button>
       <button class="btn" data-side="bottom">Contacts</button>
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <span class="lang-sep">|</span>
+        <button class="lang-btn" data-lang="fr">FR</button>
+      </div>
     </div>
 
     <section class="scene">
@@ -44,7 +43,6 @@
             </div>
             <div class="image df fd-r">
               <div class="image-wrapper">
-                <!-- Replace with your own photo if you want -->
                 <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=800"
                      alt="Theophile Boraud portrait placeholder">
               </div>
@@ -55,25 +53,21 @@
         <!-- BACK – EDUCATION -->
         <div class="cube-face cube-face-back">
           <p class="intro-heading">Educa<span>tion</span></p>
-
           <div class="work-edu-section">
             <h4 class="work-edu-heading date">2025 – Present</h4>
             <h4 class="work-edu-heading company">MSc in Computer Science</h4>
             <p class="work-edu-location">University of Bath, UK</p>
           </div>
-
           <div class="work-edu-section">
             <h4 class="work-edu-heading date">2020 – 2022</h4>
             <h4 class="work-edu-heading company">Master in Game Design</h4>
             <p class="work-edu-location">ICAN, Paris, FR</p>
           </div>
-
           <div class="work-edu-section">
             <h4 class="work-edu-heading date">2015 – 2019</h4>
             <h4 class="work-edu-heading company">BSc (Hons) Computer Science</h4>
             <p class="work-edu-location">University of Warwick, UK</p>
           </div>
-
           <div class="work-edu-section">
             <h4 class="work-edu-heading date">2012 – 2015</h4>
             <h4 class="work-edu-heading company">Baccalauréat Scientifique</h4>
@@ -84,31 +78,26 @@
         <!-- RIGHT – EXPERIENCE -->
         <div class="cube-face cube-face-right">
           <p class="intro-heading">Wo<span>rk</span></p>
-
           <div class="work-edu-section">
             <h4 class="work-edu-heading date">2025 – Present</h4>
             <h4 class="work-edu-heading company">Software Engineer</h4>
             <p class="work-edu-location">Freelance</p>
           </div>
-
           <div class="work-edu-section">
             <h4 class="work-edu-heading date">2021 – 2025</h4>
             <h4 class="work-edu-heading company">Software/Game Developer</h4>
             <p class="work-edu-location">Apperture, Bordeaux, FR</p>
           </div>
-
           <div class="work-edu-section">
             <h4 class="work-edu-heading date">2021</h4>
             <h4 class="work-edu-heading company">Game Developer</h4>
             <p class="work-edu-location">TRIBIEW, Paris, FR</p>
           </div>
-
           <div class="work-edu-section">
             <h4 class="work-edu-heading date">2021</h4>
             <h4 class="work-edu-heading company">Game Developer – Freelance</h4>
             <p class="work-edu-location">CASDEN Banque Populaire</p>
           </div>
-
           <div class="work-edu-section">
             <h4 class="work-edu-heading date">2019 – 2020</h4>
             <h4 class="work-edu-heading company">Research Intern</h4>
@@ -119,14 +108,12 @@
         <!-- LEFT – SKILLS -->
         <div class="cube-face cube-face-left">
           <p class="intro-heading">Ski<span>lls</span></p>
-
           <div class="certificate-section">
             <h4 class="certificate-date">Languages:</h4>
             <p class="certificate-content">French</p>
             <p class="certificate-content">English (C1, TOEIC 990/990)</p>
             <p class="certificate-content">Spanish (B2)</p>
           </div>
-
           <div class="certificate-section">
             <h4 class="certificate-date">Programming:</h4>
             <div class="certificate-grid">
@@ -138,7 +125,6 @@
               <p class="certificate-content">Haskell</p>
             </div>
           </div>
-
           <div class="certificate-section">
             <h4 class="certificate-date">Tools & Frameworks:</h4>
             <div class="certificate-grid">
@@ -161,47 +147,74 @@
 
             <div class="project-card" data-index="0">
               <div class="project-img-placeholder"></div>
-              <p class="project-card-title">Medical VR Training</p>
+              <div class="project-card-text">
+                <p class="project-card-title">Barrel</p>
+                <p class="project-card-subtitle">Dart tracking game system</p>
+              </div>
             </div>
 
             <div class="project-card" data-index="1">
               <div class="project-img-placeholder"></div>
-              <p class="project-card-title">VR Serious Games</p>
+              <div class="project-card-text">
+                <p class="project-card-title">Vortex Experience</p>
+                <p class="project-card-subtitle">Immersive VR cooperation game</p>
+              </div>
             </div>
 
             <div class="project-card" data-index="2">
               <div class="project-img-placeholder"></div>
-              <p class="project-card-title">Funding Gamification App</p>
+              <div class="project-card-text">
+                <p class="project-card-title">Hemosims</p>
+                <p class="project-card-subtitle">VR simulation for medical professionals</p>
+              </div>
             </div>
 
             <div class="project-card" data-index="3">
               <div class="project-img-placeholder"></div>
-              <p class="project-card-title">Serious Game – CASDEN</p>
+              <div class="project-card-text">
+                <p class="project-card-title">CrackArt</p>
+                <p class="project-card-subtitle">Physics-based versus game</p>
+              </div>
             </div>
 
             <div class="project-card" data-index="4">
               <div class="project-img-placeholder"></div>
-              <p class="project-card-title">Working Memory Model</p>
+              <div class="project-card-text">
+                <p class="project-card-title">Territoriaux</p>
+                <p class="project-card-subtitle">Financial education through gameplay</p>
+              </div>
             </div>
 
             <div class="project-card" data-index="5">
               <div class="project-img-placeholder"></div>
-              <p class="project-card-title">Edmond</p>
+              <div class="project-card-text">
+                <p class="project-card-title">Working Memory Model</p>
+                <p class="project-card-subtitle">Research prototype, published at INRIA</p>
+              </div>
             </div>
 
             <div class="project-card" data-index="6">
               <div class="project-img-placeholder"></div>
-              <p class="project-card-title">Portfolio Website</p>
+              <div class="project-card-text">
+                <p class="project-card-title">Tribiew</p>
+                <p class="project-card-subtitle">Collaborative live streaming platform</p>
+              </div>
             </div>
 
             <div class="project-card" data-index="7">
               <div class="project-img-placeholder"></div>
-              <p class="project-card-title">Project 8</p>
+              <div class="project-card-text">
+                <p class="project-card-title">Edmond</p>
+                <p class="project-card-subtitle">Narrative walking simulator</p>
+              </div>
             </div>
 
             <div class="project-card" data-index="8">
               <div class="project-img-placeholder"></div>
-              <p class="project-card-title">Project 9</p>
+              <div class="project-card-text">
+                <p class="project-card-title">HistoChess</p>
+                <p class="project-card-subtitle">Historic auto-battler prototype</p>
+              </div>
             </div>
 
           </div>
@@ -210,40 +223,25 @@
         <!-- BOTTOM – CONTACTS -->
         <div class="cube-face cube-face-bottom">
           <p class="intro-heading">Con<span>tacts</span></p>
-
           <h4 class="work-edu-heading">
             <i class="fas fa-location-arrow"></i> Bordeaux, France
           </h4>
-
           <h4 class="work-edu-heading">
             <i class="far fa-envelope"></i>
             <a href="mailto:theoboraud@outlook.com">theoboraud@outlook.com</a>
           </h4>
-
           <h4 class="work-edu-heading">
             <i class="fas fa-phone"></i>
             <a href="tel:+33645489005">+33 6 45 48 90 05</a>
           </h4>
-
           <div class="social-media-btns">
-            <!-- CV / Resume -->
-            <a href="Resume_Theophile_Boraud_2025_12_SoftwareDeveloper.pdf"
-               target="_blank"
-               rel="noopener">
+            <a href="Resume_Theophile_Boraud_2025_12_SoftwareDeveloper.pdf" target="_blank" rel="noopener">
               <i class="fas fa-file-pdf"></i>
             </a>
-
-            <!-- LinkedIn -->
-            <a href="https://www.linkedin.com/in/theophile-boraud-976732133/?locale=en"
-               target="_blank"
-               rel="noopener">
+            <a href="https://www.linkedin.com/in/theophile-boraud-976732133/?locale=en" target="_blank" rel="noopener">
               <i class="fab fa-linkedin"></i>
             </a>
-
-            <!-- GitHub -->
-            <a href="https://github.com/theoboraud"
-               target="_blank"
-               rel="noopener">
+            <a href="https://github.com/theoboraud" target="_blank" rel="noopener">
               <i class="fab fa-github"></i>
             </a>
           </div>
@@ -255,16 +253,20 @@
 
   <script src="script.js" defer></script>
 
-  <!-- PROJECT MODAL — outside main so it escapes the 3D context -->
+  <!-- PROJECT MODAL -->
   <div class="project-modal-overlay" id="projectModal">
     <div class="project-modal">
       <button class="modal-close" id="modalClose">&times;</button>
-      <div class="modal-img-placeholder" id="modalImgPlaceholder"></div>
-      <img class="modal-img" id="modalImg" src="" alt="">
-      <iframe class="modal-youtube" id="modalYoutube" src="" frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen></iframe>
+      <div class="carousel">
+        <button class="carousel-arrow carousel-prev" id="carouselPrev">&#8249;</button>
+        <div class="carousel-track-wrapper">
+          <div class="carousel-track" id="carouselTrack"></div>
+        </div>
+        <button class="carousel-arrow carousel-next" id="carouselNext">&#8250;</button>
+      </div>
+      <div class="carousel-thumbs" id="carouselThumbs"></div>
       <h2 class="modal-title" id="modalTitle"></h2>
+      <div class="modal-badges" id="modalBadges"></div>
       <p class="modal-description" id="modalDescription"></p>
       <p class="modal-stack" id="modalStack"></p>
       <a class="modal-link" id="modalLink" href="#" target="_blank" rel="noopener">
